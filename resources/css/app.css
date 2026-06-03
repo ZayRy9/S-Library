@@ -1,0 +1,9 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'Hicheta';
+    src: url('/fonts/Hicheta.ttf') format('truetype');
+}
